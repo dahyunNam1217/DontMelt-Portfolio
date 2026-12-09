@@ -1,0 +1,12 @@
+Binaries/
+Intermediate/
+Saved/
+DerivedDataCache/
+.vs/
+*.user
+*.suo
+*.dmp
+*.log
+*.zip
+*.uasset
+*.umap
